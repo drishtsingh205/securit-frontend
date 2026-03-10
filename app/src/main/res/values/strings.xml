@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PrivacyLens</string>
+    <string name="vpn_description">Requires VPN permission to analyze local network behavior and detect privacy risks.</string>
+</resources>
